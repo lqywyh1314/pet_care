@@ -1,0 +1,44 @@
+# Dependencies
+/node_modules/
+
+# Next.js build output
+/.next/
+/out/
+
+# Production output
+/build/
+
+# Test coverage
+/coverage/
+
+# Local environment files (keep example templates trackable)
+.env*
+!.env.example
+!.env.*.example
+
+# TypeScript incremental build cache
+*.tsbuildinfo
+
+# Package-manager and runtime logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Hosting providers
+/.vercel/
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local temporary files
+*.tmp
+*.temp
+*.bak
+*~
